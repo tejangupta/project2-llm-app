@@ -1,0 +1,8 @@
+streamlit
+transformers
+sentencepiece
+torch
+PyPDF2
+python-docx
+beautifulsoup4
+openai
